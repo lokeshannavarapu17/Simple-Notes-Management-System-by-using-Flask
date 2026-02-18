@@ -1,0 +1,83 @@
+/* Page Container */
+.container {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Table Styling */
+.files-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+.files-table thead {
+    background-color: #6c63ff;
+    color: white;
+}
+
+.files-table th,
+.files-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Row Hover Effect */
+.files-table tbody tr:hover {
+    background-color: #f5f5ff;
+}
+
+/* Common Button Style */
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+/* View Button */
+.view-btn {
+    background-color: #17a2b8;
+}
+
+.view-btn:hover {
+    background-color: #138496;
+}
+
+/* Download Button */
+.download-btn {
+    background-color: #28a745;
+}
+
+.download-btn:hover {
+    background-color: #218838;
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #dc3545;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* No Files Text */
+.no-files {
+    font-size: 18px;
+    color: gray;
+    margin-top: 20px;
+}

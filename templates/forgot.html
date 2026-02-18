@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Email Page</title>
+
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='forgot.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <p class="message">{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <h2>Email Verification</h2>
+
+        <form method="POST">
+            <label>Email :</label>
+            <input type="email" name="Email" placeholder="Enter email" required>
+            <button type="submit">Submit</button>
+        </form>
+
+        <a href="{{ url_for('forgot') }}"></a>
+
+    </div>
+
+</body>
+</html>
